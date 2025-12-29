@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi-Step Form</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <!-- Progress -->
+      <div class="progress">
+        <div class="step active">1</div>
+        <div class="line"></div>
+        <div class="step">2</div>
+        <div class="line"></div>
+        <div class="step">3</div>
+      </div>
+
+      <!-- Form -->
+      <form class="form">
+        <!-- Step 1 -->
+        <section class="form-step active">
+          <h2>Información personal</h2>
+
+          <label>
+            Nombre
+            <input type="text" placeholder="Tu nombre" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" placeholder="correo@email.com" required />
+          </label>
+
+          <div class="buttons">
+            <button type="button" class="next">Siguiente</button>
+          </div>
+        </section>
+
+        <!-- Step 2 -->
+        <section class="form-step">
+          <h2>Cuenta</h2>
+
+          <label>
+            Usuario
+            <input type="text" placeholder="usuario123" required />
+          </label>
+
+          <label>
+            Contraseña
+            <input type="password" placeholder="••••••••" required />
+          </label>
+
+          <div class="buttons">
+            <button type="button" class="prev">Atrás</button>
+            <button type="button" class="next">Siguiente</button>
+          </div>
+        </section>
+
+        <!-- Step 3 -->
+        <section class="form-step">
+          <h2>Confirmación</h2>
+
+          <p>Revisa que toda la información sea correcta.</p>
+
+          <div class="buttons">
+            <button type="button" class="prev">Atrás</button>
+            <button type="submit" class="submit">Finalizar</button>
+          </div>
+        </section>
+      </form>
+    </main>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
